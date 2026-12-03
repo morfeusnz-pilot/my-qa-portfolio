@@ -62,6 +62,6 @@
 
 ![Screen](Репорт%201.png)
 
-![Screen](Репорт 2.png)
+![Screen](Репорт%202.png)
 
-![Screen](Репорт 3.png)
+![Screen](Репорт%203.png)
