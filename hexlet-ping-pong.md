@@ -31,6 +31,6 @@ https://software-lifecycle-unstable-app-ru.hexlet.app/.
    **Дополнительно:** Ошибка 
    воспроизводится со всеми валидными адресами (проверено на https://google.ru, https://yandex.ru).
 
-![[Pasted image 20261117214950.png]]
+![Sreen](Pin-Pong.png)
 
 #hexlet #manual-testing #test-case #bug-report
