@@ -10,4 +10,4 @@ Currently taking a course at Hexlet: **"QA Engineer: from Zero to Automation in 
 * [Hexlet "Ping-Pong" Educational Project](./hexlet-ping-pong.md) — A test case and a bug report for a server error.
 
 ## 📫 Contact Me
-* Telegram: @Kaspar871
+* Email: morfeusnz@gmail.com
